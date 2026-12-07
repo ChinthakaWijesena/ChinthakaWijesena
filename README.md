@@ -88,13 +88,14 @@ const chinthaka = {
   <img src="https://raw.githubusercontent.com/ChinthakaWijesena/ChinthakaWijesena/output/github-snake-dark.svg" alt="Snake animation" width="100%"/>
 </div>
 
+<br/>
 
-  After you deploy your own github-readme-stats, replace YOUR-APP.vercel.app below,
-  then remove the comment wrapper around this block.
+<!-- ═══════════════ GITHUB STATS ═══════════════ -->
+## 📈 &nbsp;GitHub Stats
 
 <div align="center">
-  <img height="180" src="https://YOUR-APP.vercel.app/api?username=ChinthakaWijesena&show_icons=true&theme=default&hide_border=true&bg_color=FFFFFF&title_color=1C6D3D&icon_color=1C6D3D&text_color=355A44&count_private=true&include_all_commits=true" alt="GitHub stats"/>
-  <img height="180" src="https://YOUR-APP.vercel.app/api/top-langs/?username=ChinthakaWijesena&layout=compact&theme=default&hide_border=true&bg_color=FFFFFF&title_color=1C6D3D&text_color=355A44" alt="Top languages"/>
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ChinthakaWijesena&theme=vue" alt="GitHub stats"/>
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ChinthakaWijesena&theme=vue" alt="Top languages"/>
 </div>
 
 
