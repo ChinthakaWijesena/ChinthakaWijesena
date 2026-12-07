@@ -80,12 +80,12 @@ const chinthaka = {
 </div>
 
 
-  1. Add snake.yml to .github/workflows/ in this repo
-  2. Run it once from the Actions tab
-  3. Remove the comment wrapper around this block to show the snake
-
 <div align="center">
-  <img src="https://raw.githubusercontent.com/ChinthakaWijesena/ChinthakaWijesena/output/github-snake-dark.svg" alt="Snake animation" width="100%"/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ChinthakaWijesena/ChinthakaWijesena/output/github-snake-dark.svg"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ChinthakaWijesena/ChinthakaWijesena/output/github-snake.svg"/>
+    <img src="https://raw.githubusercontent.com/ChinthakaWijesena/ChinthakaWijesena/output/github-snake.svg" alt="Green GitHub contribution snake animation" width="100%"/>
+  </picture>
 </div>
 
 <br/>
